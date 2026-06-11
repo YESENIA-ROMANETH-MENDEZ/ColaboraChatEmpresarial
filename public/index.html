@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColaboraChat Empresarial</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>ColaboraChat Empresarial</h1>
+
+    <!-- Login -->
+    <div id="login">
+
+        <h2>Iniciar Sesión</h2>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Ingrese su nombre">
+
+        <button onclick="login()">
+            Entrar
+        </button>
+
+    </div>
+
+    <hr>
+
+    <!-- Mensajes -->
+    <h2>Mensajes</h2>
+
+    <div id="messages"></div>
+
+    <br>
+
+    <!-- Enviar mensaje -->
+    <input
+        type="text"
+        id="message"
+        placeholder="Escriba un mensaje">
+
+    <button onclick="sendMessage()">
+        Enviar
+    </button>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
